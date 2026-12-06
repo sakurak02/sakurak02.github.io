@@ -7,3 +7,4 @@ Sitemap: https://sakurak02.github.io/denken-study-log/sitemap.xml
 Sitemap: https://sakurak02.github.io/literature-in-brief/sitemap.xml
 Sitemap: https://sakurak02.github.io/quiet-museum/sitemap.xml
 Sitemap: https://sakurak02.github.io/some-clouds/sitemap.xml
+Sitemap: https://sakurak02.github.io/kokumo-comics/sitemap.xml
